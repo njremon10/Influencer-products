@@ -1,0 +1,303 @@
+/* shared style */
+.display{
+    display: flex;
+}
+
+.btn-primary{
+    background-color: rgba(224, 44, 109, 1);
+    color: white;
+    padding: 10px 24px;
+    border-radius: 41px;
+    border: 0px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+/* Nav styles */
+.navbar{
+    justify-content: space-between;
+    margin: 0px 120px;
+
+    /* border: 2px solid blue; */
+}
+.nav h3{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-list{
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-item a{
+   text-decoration: none;
+    
+}
+
+/* Header Style */
+
+.header{
+    margin: 0px 120px;
+    /* justify-content: space-between; */
+    justify-content: space-around;
+    /* border: 2px solid red; */
+  
+
+}
+.header-container{
+    max-width: 580px;
+    height: 270px;
+    /* border: 2px solid blue; */
+    align-items: center;
+    justify-content: center;
+    margin-top: 150px;
+    /* margin-left: 120px; */
+}
+
+.header-img{
+    /* border: 2px solid blue; */
+    width: 440px;
+    height: 410px;
+    margin-top: 80px;
+    /* margin-left: 133px; */
+    /* margin-right: 165px;  */
+
+    
+}
+
+.header-title{
+    font-weight: bold;
+    font-size: 52px;
+}
+
+.header-description{
+    font-size: 16px;
+    font-weight: 600;
+    color: rgba(58, 58, 58, 1);
+}
+
+/* Brand section style */
+.brand{
+    width: 1140px;
+    height: 110px;
+    background-color: whitesmoke;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    align-items: center;
+    /* border: 2px solid tomato; */
+    margin: 50px auto; 
+}
+
+/* Populer Collection Section style */
+
+.populer{
+    max-width: 1150px;
+    margin: 0px auto;
+}
+.populer > h3{
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center;
+    color: rgba(58, 58, 58, 1);
+}
+.collection{
+     max-width: 1150px;
+    margin: 0px auto;
+    gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+
+.collection-container{
+    box-shadow: 0 0 40px 0 rgba(0, 0, 0, 0.15);
+    padding: 17px 14px;
+}
+
+.collection-container img{
+    width: 100%;
+}
+
+.collection-title{
+    font-weight: 500;
+    font-size: 28px;
+    color: rgba(24, 25, 31, 1);
+    margin-top: 16px;
+    margin-bottom: 0px;
+   
+}
+
+.collection-rate{
+    font-weight: 400px;
+    font-size: 24px;
+    color: rgba(0, 0, 0, 0.87);
+    margin-top: 6px;
+    margin-bottom: 0px;
+}
+
+.collection-description{
+    font-weight: bold;
+    font-size: 14px;
+    color: rgba(120, 120, 133, 1);
+    margin-top: 15px;
+}
+
+/* Star style */
+
+/* .rating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+} */
+
+.star {
+  font-size: 18px;
+  color: #ccc;   /* default grey */
+}
+
+.filled {
+  color: orange; /* filled star */
+}
+
+.rate-text {
+  font-size: 14px;
+  color: #555;
+}
+
+.see-more-container {
+  display: flex;
+  justify-content: flex-end; /* ডান পাশে নেবে */
+  margin-top: 20px;
+}
+
+.see-more {
+  text-decoration: none;
+  color: #ff4d6d;   /* pink/red color */
+  font-weight: 600;
+  font-size: 14px;
+  
+}
+
+
+/* Place section style */
+
+.place-container{
+    max-width: 1140px;
+    margin: 50px auto;
+    /* border: 2px solid blue; */
+    gap: 90px;
+    
+}
+
+.place-title{
+    font-size: 38px;
+    font-weight: bold;
+    color: rgba(10, 8, 38, 1);
+}
+
+.place-description{
+    font-weight: bold;
+    font-size: 16px;
+    color: rgba(108, 108, 108, 1);
+}
+
+
+/* Footer style */
+.footer{
+    background-color: black;
+    /* border: 2px solid blue; */
+}
+.footer-content{
+    text-align: center;
+    /* border: 2px solid red; */
+    padding: 50px 100px;
+ 
+}
+
+.footer-title{
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+.footer-description-1{
+    color: white;
+    font-size: 14px;
+   font-weight: bold;
+    
+}
+.footer-description-2{
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 17px;
+}
+
+.footer-link a{
+    color: white;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+
+/* Mobile responsive query */
+
+@media screen and (max-width: 776px) {
+    .display{
+        
+        flex-direction: column-reverse;
+    }
+
+    header{
+        margin-bottom: 100px;
+    }
+
+    .navbar{
+        margin: 0px;
+    }
+
+    .header{
+        margin: 50px 0px;
+    }
+
+    .header-container{
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .header-img{
+        width: 100%;
+    }
+
+
+    .brand{
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        align-items: center;
+        margin: 50px auto;
+    }
+
+    .brand img{
+        width: 50%;
+         justify-content: space-around;
+         margin-top: 50px;
+    }
+
+    .populer{
+        margin-top: 100px;
+    }
+
+    .collection{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .place-content{
+        text-align: center;
+    }
+    
+    .place-img img{
+        width: 100%;
+    }
+}
